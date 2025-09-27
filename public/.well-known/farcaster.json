@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "CharityLotto DAO",
+    "subtitle": "Built with Zara",
+    "description": "CharityLotto DAO is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://e914bcb4401c4129b6a7706a17bcf181-ezzt.vercel.app",
+    "splashImageUrl": "https://e914bcb4401c4129b6a7706a17bcf181-ezzt.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://e914bcb4401c4129b6a7706a17bcf181-ezzt.vercel.app/image.png",
+    "tagline": "CharityLotto DAO",
+    "screenshotUrls": [
+      "https://e914bcb4401c4129b6a7706a17bcf181-ezzt.vercel.app/screenshot.png",
+      "https://e914bcb4401c4129b6a7706a17bcf181-ezzt.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://e914bcb4401c4129b6a7706a17bcf181-ezzt.vercel.app/api/webhook"
+  }
+}

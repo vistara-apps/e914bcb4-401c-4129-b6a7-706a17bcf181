@@ -1,0 +1,14 @@
+{
+  "name": "CharityLotto DAO",
+  "description": "CharityLotto DAO is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://e914bcb4-401c-4129-b6a7-706a17bcf181.vercel.app",
+  "properties": {
+    "app": {
+      "name": "CharityLotto DAO",
+      "description": "CharityLotto DAO is a Base Mini App built with Zara.",
+      "url": "https://e914bcb4-401c-4129-b6a7-706a17bcf181.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
