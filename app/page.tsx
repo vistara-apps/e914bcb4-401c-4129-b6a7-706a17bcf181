@@ -76,7 +76,7 @@ export default function HomePage() {
       <div className="glass-card p-6 text-center">
         <div className="flex items-center justify-center mb-4">
           <div className="relative">
-            <div className="w-20 h-20 bg-gradient-to-r from-accent to-red-400 rounded-full flex items-center justify-center glow-effect">
+            <div className="w-20 h-20 bg-gradient-to-r from-primary to-accent rounded-full flex items-center justify-center glow-effect">
               <Sparkles className="w-10 h-10 text-white" />
             </div>
             <div className="pulse-ring"></div>
@@ -84,17 +84,17 @@ export default function HomePage() {
         </div>
         <h2 className="text-2xl font-bold text-gradient mb-2">Current Draw</h2>
         <div className="text-3xl font-bold text-fg mb-1">{currentDraw.prizePoolAmount.toFixed(2)} ETH</div>
-        <div className="text-text-secondary mb-4">Prize Pool</div>
-        
+        <div className="text-secondary mb-4">Prize Pool</div>
+
         <div className="flex items-center justify-center space-x-2 mb-4">
           <Clock className="w-5 h-5 text-accent" />
           <span className="text-lg font-mono text-accent">{timeUntilDraw}</span>
         </div>
-        
-        <ProgressBar 
-          progress={75} 
-          label="Draw Progress" 
-          animated 
+
+        <ProgressBar
+          progress={75}
+          label="Draw Progress"
+          animated
         />
       </div>
 
@@ -136,7 +136,7 @@ export default function HomePage() {
     <div className="space-y-6">
       <div className="text-center mb-6">
         <h2 className="text-2xl font-bold text-gradient mb-2">Support Charities</h2>
-        <p className="text-text-secondary">10% of all ticket sales go to community-voted charities</p>
+        <p className="text-secondary">10% of all ticket sales go to community-voted charities</p>
       </div>
 
       <div className="space-y-4">
@@ -156,7 +156,7 @@ export default function HomePage() {
     <div className="space-y-6">
       <div className="text-center mb-6">
         <h2 className="text-2xl font-bold text-gradient mb-2">DAO Governance</h2>
-        <p className="text-text-secondary">Shape the future of CharityLotto DAO</p>
+        <p className="text-secondary">Shape the future of CharityLotto DAO</p>
       </div>
 
       <div className="glass-card p-6">
@@ -210,7 +210,7 @@ export default function HomePage() {
     <div className="space-y-6">
       <div className="text-center mb-6">
         <h2 className="text-2xl font-bold text-gradient mb-2">Platform Analytics</h2>
-        <p className="text-text-secondary">Real-time transparency into all platform activity</p>
+        <p className="text-secondary">Real-time transparency into all platform activity</p>
       </div>
 
       <AnalyticsDisplay data={MOCK_ANALYTICS} />

@@ -18,13 +18,13 @@ export function ProgressBar({
   const getVariantStyles = () => {
     switch (variant) {
       case 'success':
-        return 'from-green-500 to-green-600';
+        return 'from-success to-success';
       case 'warning':
-        return 'from-yellow-500 to-yellow-600';
+        return 'from-warning to-warning';
       case 'error':
-        return 'from-red-500 to-red-600';
+        return 'from-error to-error';
       default:
-        return 'from-accent to-red-400';
+        return 'from-primary to-accent';
     }
   };
 
@@ -34,7 +34,7 @@ export function ProgressBar({
     <div className="w-full">
       {(label || showPercentage) && (
         <div className="flex justify-between items-center mb-2">
-          {label && <span className="text-sm font-medium text-text-secondary">{label}</span>}
+          {label && <span className="text-sm font-medium text-secondary">{label}</span>}
           {showPercentage && (
             <span className="text-sm font-medium text-fg">{clampedProgress.toFixed(0)}%</span>
           )}

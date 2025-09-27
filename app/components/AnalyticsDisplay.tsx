@@ -14,28 +14,28 @@ export function AnalyticsDisplay({ data }: AnalyticsDisplayProps) {
       value: data.totalTicketsSold.toLocaleString(),
       icon: Trophy,
       color: 'text-accent',
-      bgColor: 'bg-accent bg-opacity-10',
+      bgColor: 'bg-accent/10',
     },
     {
       label: 'Prizes Distributed',
       value: `${data.totalPrizesPaid.toFixed(2)} ETH`,
       icon: DollarSign,
-      color: 'text-green-400',
-      bgColor: 'bg-green-400 bg-opacity-10',
+      color: 'text-success',
+      bgColor: 'bg-success/10',
     },
     {
       label: 'Charity Donations',
       value: `${data.totalCharityDonations.toFixed(2)} ETH`,
       icon: Heart,
-      color: 'text-red-400',
-      bgColor: 'bg-red-400 bg-opacity-10',
+      color: 'text-primary',
+      bgColor: 'bg-primary/10',
     },
     {
       label: 'Active Users',
       value: data.activeUsers.toLocaleString(),
       icon: Users,
-      color: 'text-blue-400',
-      bgColor: 'bg-blue-400 bg-opacity-10',
+      color: 'text-info',
+      bgColor: 'bg-info/10',
     },
   ];
 
@@ -49,13 +49,13 @@ export function AnalyticsDisplay({ data }: AnalyticsDisplayProps) {
               <Trophy className="w-6 h-6 text-white" />
             </div>
           </div>
-          <h3 className="text-lg font-semibold text-text-secondary mb-1">Current Prize Pool</h3>
+          <h3 className="text-lg font-semibold text-secondary mb-1">Current Prize Pool</h3>
           <div className="text-3xl font-bold text-gradient mb-2">
             {data.currentPrizePool.toFixed(2)} ETH
           </div>
           <div className="flex items-center justify-center space-x-1">
-            <TrendingUp className="w-4 h-4 text-green-400" />
-            <span className="text-sm text-green-400 font-medium">Growing</span>
+            <TrendingUp className="w-4 h-4 text-success" />
+            <span className="text-sm text-success font-medium">Growing</span>
           </div>
         </div>
       </div>
@@ -73,7 +73,7 @@ export function AnalyticsDisplay({ data }: AnalyticsDisplayProps) {
               <div className={`text-lg font-bold ${metric.color}`}>
                 {metric.value}
               </div>
-              <div className="text-xs text-text-secondary leading-tight">
+              <div className="text-xs text-secondary leading-tight">
                 {metric.label}
               </div>
             </div>
@@ -86,16 +86,16 @@ export function AnalyticsDisplay({ data }: AnalyticsDisplayProps) {
         <h4 className="font-semibold text-fg mb-3">Community Impact</h4>
         <div className="space-y-3">
           <div className="flex justify-between items-center">
-            <span className="text-sm text-text-secondary">Charity Impact Rate</span>
+            <span className="text-sm text-secondary">Charity Impact Rate</span>
             <span className="text-sm font-medium text-accent">10%</span>
           </div>
           <div className="flex justify-between items-center">
-            <span className="text-sm text-text-secondary">Platform Transparency</span>
-            <span className="text-sm font-medium text-green-400">100%</span>
+            <span className="text-sm text-secondary">Platform Transparency</span>
+            <span className="text-sm font-medium text-success">100%</span>
           </div>
           <div className="flex justify-between items-center">
-            <span className="text-sm text-text-secondary">Fair Play Guarantee</span>
-            <span className="text-sm font-medium text-green-400">Verified</span>
+            <span className="text-sm text-secondary">Fair Play Guarantee</span>
+            <span className="text-sm font-medium text-success">Verified</span>
           </div>
         </div>
       </div>
