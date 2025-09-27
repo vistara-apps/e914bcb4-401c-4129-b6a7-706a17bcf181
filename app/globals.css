@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Warm Social Theme - Dark teal background with coral accents */
+  --color-bg: hsl(185, 25%, 12%);
+  --color-fg: hsl(0, 0%, 95%);
+  --color-accent: #ff6b6b;
+  --color-surface: hsl(185, 20%, 18%);
+  --color-text-primary: hsl(0, 0%, 95%);
+  --color-text-secondary: hsl(0, 0%, 70%);
+  
+  /* Additional theme colors */
+  --color-success: #4ade80;
+  --color-warning: #fbbf24;
+  --color-error: #ef4444;
+  --color-info: #3b82f6;
+  
+  /* Gradients */
+  --gradient-primary: linear-gradient(135deg, var(--color-accent), #ff8e8e);
+  --gradient-surface: linear-gradient(135deg, var(--color-surface), hsl(185, 22%, 20%));
+}
+
+[data-theme="celo"] {
+  --color-bg: hsl(0, 0%, 0%);
+  --color-fg: hsl(0, 0%, 100%);
+  --color-accent: #fbcc5c;
+  --color-surface: hsl(0, 0%, 8%);
+  --color-text-primary: hsl(0, 0%, 100%);
+  --color-text-secondary: hsl(0, 0%, 70%);
+}
+
+[data-theme="solana"] {
+  --color-bg: hsl(270, 30%, 8%);
+  --color-fg: hsl(0, 0%, 95%);
+  --color-accent: #9945ff;
+  --color-surface: hsl(270, 25%, 12%);
+  --color-text-primary: hsl(0, 0%, 95%);
+  --color-text-secondary: hsl(0, 0%, 70%);
+}
+
+[data-theme="base"] {
+  --color-bg: hsl(220, 40%, 8%);
+  --color-fg: hsl(0, 0%, 95%);
+  --color-accent: #0052ff;
+  --color-surface: hsl(220, 35%, 12%);
+  --color-text-primary: hsl(0, 0%, 95%);
+  --color-text-secondary: hsl(0, 0%, 70%);
+}
+
+[data-theme="coinbase"] {
+  --color-bg: hsl(220, 50%, 6%);
+  --color-fg: hsl(0, 0%, 95%);
+  --color-accent: #0052ff;
+  --color-surface: hsl(220, 45%, 10%);
+  --color-text-primary: hsl(0, 0%, 95%);
+  --color-text-secondary: hsl(0, 0%, 70%);
+}
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+  
+  body {
+    @apply bg-bg text-fg font-sans antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-surface backdrop-blur-sm border border-white border-opacity-10 rounded-lg shadow-card;
+    background: linear-gradient(135deg, var(--color-surface), rgba(255, 255, 255, 0.05));
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-r from-accent to-red-400 text-white px-6 py-3 rounded-lg font-medium hover:shadow-lg transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  
+  .btn-secondary {
+    @apply bg-surface text-fg border border-white border-opacity-20 px-6 py-3 rounded-lg font-medium hover:bg-opacity-80 transition-all duration-200;
+  }
+  
+  .metric-card {
+    @apply glass-card p-4 hover:bg-opacity-15 transition-all duration-200;
+  }
+  
+  .glow-effect {
+    @apply animate-glow;
+  }
+  
+  .pulse-ring {
+    @apply absolute inset-0 rounded-full border-2 border-accent animate-ping opacity-20;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-accent to-red-400 bg-clip-text text-transparent;
+  }
+  
+  .container-app {
+    @apply max-w-xl mx-auto px-4;
+  }
+}
